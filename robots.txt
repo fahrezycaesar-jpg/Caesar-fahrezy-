@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fahrezycaesar-jpg.github.io/Caesar-fahrezy-/sitemap.xml
